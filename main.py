@@ -1,5 +1,6 @@
 # ----------------- App entry  point -------------------
 import flet as ft
+import os
 from screens.login import LoginScreen
 
 def main(page:ft.Page):
