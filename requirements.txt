@@ -1,19 +1,20 @@
-# ---- Core app ----
-flet==0.86.5
-#flet-web==0.86.5
-fastapi<0.100
-flet-desktop          # native window ke liye (agar sirf 'flet' se hi window na khule)
-websockets>=12.0             # chat.py aur ws_server.py dono ke liye
-mysql-connector-python # database/db.py
-python-dotenv          # .env file (.env se MYSQL_*, GEMINI_API_KEY waghera padhne ke liye)
 
-# ---- Camera screen (camera.py -- flet_camera based) ----
+# ---- Core App ----
+flet==0.86.5
+fastapi>=0.115.12,<0.145
+websockets>=12.0
+mysql-connector-python
+python-dotenv
+
+# ---- Camera ----
 flet-camera
 
-# ---- Mic screen (mic.py -- record + speech-to-text) ----
+# ---- Microphone ----
 flet-audio-recorder
 SpeechRecognition
+
+# ---- Security ----
 bcrypt
 
-# ---- Gallery / image resize (photo.py) ----
+# ---- Gallery / Image Processing ----
 Pillow
